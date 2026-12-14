@@ -17,7 +17,12 @@
     margin: 0;
     background-color: var(--color-page);
     color: var(--color-ink);
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
+  }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
   }
 }
 
