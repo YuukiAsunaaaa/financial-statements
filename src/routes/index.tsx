@@ -19,7 +19,7 @@ function Home() {
 </p>
    <p>
   <a
-    href="https://db-sales-sigma.vercel.app"
+    href="https://db-sales-sigma.vercel.app/"
     target="_blank"
     rel="noopener noreferrer"
     className="underline"
